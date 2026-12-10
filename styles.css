@@ -1,0 +1,173 @@
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  background: #eaf5ee; 
+  color: #1b2428;
+}
+
+header {
+  background: #154734; 
+  color: white;
+  text-align: center;
+  padding: 28px 20px;
+}
+
+header h1 {
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+
+nav {
+  display: flex;
+  justify-content: center;
+  background: #1f6b4a; 
+  border-bottom: 4px solid #f2c400; 
+}
+
+nav a {
+  padding: 14px 24px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background: #f2c400; 
+  color: black;
+}
+
+
+main {
+  max-width: 700px;
+  margin: 24px auto;
+  padding: 24px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+h2 {
+  color: #154734; 
+  border-bottom: 2px solid #f2c400;
+  padding-bottom: 6px;
+}
+
+/* Roster list */
+#rosterList {
+  margin-top: 16px;
+  padding-left: 24px;
+}
+
+#rosterList li {
+  padding: 6px 0;
+  border-bottom: 1px solid #d5e5dc;
+}
+
+/* Pictures */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.team-photo {
+  display: block;
+  width: 400px;        
+  max-width: 100%;     
+  height: auto;       
+  margin: 16px auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.player-photo {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 50%;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+/* Form fields */
+input[type="text"],
+select,
+textarea {
+  padding: 8px;
+  border: 1px solid #9bb8a8;
+  border-radius: 4px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+input[type="text"]:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #f2c400;
+}
+
+
+#message {
+  font-weight: bold;
+  color: #b00020;
+}
+
+
+button {
+  background: #1f6b4a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #154734;
+}
+
+
+.form-row {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.side-photo {
+  width: 250px;
+  max-width: 40%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+footer {
+  text-align: center;
+  background: #154734;
+  color: white;
+  padding: 14px;
+}
+
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  main {
+    margin: 12px;
+    padding: 16px;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+
+  .side-photo {
+    max-width: 100%;
+  }
+}

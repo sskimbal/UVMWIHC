@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interest Form | UVM Women's Ice Hockey Club</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>UVM Women's Ice Hockey Club</h1>
+  </header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="roster.html">Roster</a>
+    <a href="interest.html">Interest Form</a>
+  </nav>
+  <main>
+    <section>
+      <h2>Interest Form</h2>
+      <p>Interested in getting on the ice or learning more about our club? Fill this form out and we'll be in touch. In the mean time, be sure to give us a follow on Instagram so you can keep up with us! @UVMWIHC</p>
+
+      <div class="form-row">
+        <form id="interestForm">
+          <p>
+            <label for="name">Name:</label>
+            <input type="text" id="name">
+          </p>
+          <p>
+            <label for="email">Email:</label>
+            <input type="text" id="email">
+          </p>
+          <p>
+            <label for="experience">Experience level:</label>
+            <select id="experience">
+              <option value="">-- Choose --</option>
+              <option>Beginner</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
+            </select>
+          </p>
+          <p>
+            <label for="reason">Why are you interested? Tell us more about your hockey experience!</label><br>
+            <textarea id="reason" rows="3" cols="30"></textarea>
+          </p>
+          <p id="message"></p>
+          <button type="submit">Submit Interest</button>
+        </form>
+
+        <img src="images/interest.jpg" alt="UVM Women's Ice Hockey Club players on the ice" class="side-photo">
+      </div>
+    </section>
+   
+  </main>
+  <footer>
+    <p> 2026-2027 UVM Women's Ice Hockey Club</p>
+  </footer>
+  <script src="interest.js"></script>
+</body>
+</html>
